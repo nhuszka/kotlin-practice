@@ -11,4 +11,34 @@ fun main() {
         // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
         println("i = $i")
     }
+
+    val inventory = Inventory()
+
+    inventory.add("sku1", 1)
+    inventory.add("sku2", 1)
+    inventory.add("sku1", 1)
+
+    println("sku1 inventory: " + inventory.get("sku1").get())
+    println("sku2 inventory: " + inventory.get("sku2").get())
+    println("low stock: " + inventory.lowStock(2))
+
+    val inventoryKt = InventoryKt()
+
+    inventoryKt.add("sku1", 1)
+    inventoryKt.add("sku2", 1)
+    inventoryKt.add("sku1", 1)
+
+    println("sku1 inventory: " + inventoryKt.get("sku1"))
+    println("sku2 inventory: " + inventoryKt.get("sku2"))
+    println("low stock: " + inventoryKt.lowStock(2))
+
+    val inventoryKt2 = InventoryKt2()
+
+    inventoryKt2.add("sku1", 1)
+    inventoryKt2.add("sku2", 1)
+    inventoryKt2.add("sku1", 1)
+
+    println("sku1 inventory: " + inventoryKt2["sku1"])
+    println("sku2 inventory: " + inventoryKt2["sku2"])
+    println("low stock: " + inventoryKt.lowStock(2))
 }
